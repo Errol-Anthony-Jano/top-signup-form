@@ -47,10 +47,22 @@ form {
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    align-items: flex-start;
-    padding: 2rem;
 }
 
 #form-header > p {
     font-size: 1.5rem;
+}
+
+#form-content {
+    background: white;
+}
+
+#form-header, #form-content, #form-footer {
+    padding: 2rem;
+}
+
+.field {
+    display: flex;
+    width: 30%;
+    flex-direction: column;
 }
