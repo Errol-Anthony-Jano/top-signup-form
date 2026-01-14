@@ -23,30 +23,38 @@
             </div>
             <div id="form-content">
                 <h1>Let's do this!</h1>
-                <div class="field">
-                    <label for="fname">FIRST NAME</label>
-                    <input name="fname" id="fname" type="text">
+                <div id="fieldset">
+                    <div class="field">
+                        <label for="fname">FIRST NAME</label>
+                        <input name="fname" id="fname" type="text" required>
+                    </div>
+                    <div class="field">
+                        <label for="lname">LAST NAME</label>
+                        <input name="lname" id="lname" type="text" required>
+                    </div>
+                    <div class="field">
+                        <label for="email">EMAIL</label>
+                        <input name="email" id="email" type="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="phone-number">PHONE NUMBER</label>
+                        <input name="phone-number" id="phone-number" type="number" required>
+                    </div>
+                    <div class="field">
+                        <label for="password">PASSWORD</label>
+                        <input class="password" name="password" id="password" type="password" required minlength="8" maxlength="16" placeholder="8-16 characters, 1 upper, 1 lower, 1 symbol">
+                    </div>
+                    <div class="field">
+                        <label for="confirm-password">CONFIRM PASSWORD</label>
+                        <input class="password" name="confirm-password" id="confirm-password" type="password" required minlength="8" maxlength="16" placeholder="8-16 characters, 1 upper, 1 lower, 1 symbol">
+                    </div>
                 </div>
-                <div class="field">
-                    <label for="lname">LAST NAME</label>
-                    <input name="lname" id="lname" type="text">
+            </div>
+            <div id="form-footer">
+                <div id="btn-container">
+                    <button id="btn-submit">Submit</button>
                 </div>
-                <div class="field">
-                    <label for="email">EMAIL</label>
-                    <input name="email" id="email" type="email">
-                </div>
-                <div class="field">
-                    <label for="phone-number">PHONE NUMBER</label>
-                    <input name="phone-number" id="phone-number" type="number">
-                </div>
-                <div class="field">
-                    <label for="password">PASSWORD</label>
-                    <input name="password" id="password" type="password">
-                </div>
-                <div class="field">
-                    <label for="confirm-password">PHONE NUMBER</label>
-                    <input name="confirm-password" id="confirm-password" type="password">
-                </div>
+                <p>Already have an account? <a href="#">Log in</a> </p>
             </div>
         </form>
     </main>
